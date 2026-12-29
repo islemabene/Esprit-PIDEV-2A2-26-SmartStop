@@ -1,8 +1,0 @@
-config.php
-.env
-.vscode/
-.idea/
-vendor/
-node_modules/
-*.log
-Thumbs.db
